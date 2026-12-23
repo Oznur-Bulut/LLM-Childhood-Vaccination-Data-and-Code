@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use this dataset or code, cite the published repository record and
+  its associated article when available.
+title: Dataset and analysis code for the comparative evaluation of quality, factual
+  accuracy, and readability of large language model responses to childhood vaccination
+  questions
+type: dataset
+version: 1.0.0
+authors:
+- family-names: Bulut
+  given-names: Öznur
+- family-names: Somer
+  given-names: Ayper
+- family-names: Büyükcam
+  given-names: Ayşe
+- family-names: Keskindemirci
+  given-names: Gonca
+- family-names: Böncüoğlu
+  given-names: Elif
+- family-names: Kıymet
+  given-names: Elif
+- family-names: Ergenc
+  given-names: Zeynep
+- family-names: Oğultekin Vazgeçer
+  given-names: Ebru
+- family-names: Hançerli Törün
+  given-names: Selda
+keywords:
+- large language models
+- childhood vaccination
+- health information quality
+- factual accuracy
+- readability
+- reproducibility

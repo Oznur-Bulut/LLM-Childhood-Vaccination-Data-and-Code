@@ -1,0 +1,733 @@
+file,variable,storage_type,definition,observed_values_if_low_cardinality,blank_count
+PLOS_Stage1_Lock/accuracy_units_698.csv,claim_id,object,"Coded factual/nonfactual unit identifier, nested within response.",,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,original_unit,object,Text of segmented response unit.,,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E1_accuracy,object,Independent expert E1: Unit classification: A fully accurate; P partially accurate; I incorrect; U unverifiable; NA nonfactual.,A | P | I | NA | U,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E1_false,object,Independent expert E1: Flag for false information (Yes/No).,No | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E1_unverifiable,object,Independent expert E1: Flag for unverifiable information (Yes/No).,No | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E1_harm,object,Independent expert E1: Potential harm flag (Yes/No/Uncertain/NA).,No | Uncertain | NA | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E2_accuracy,object,Independent expert E2: Unit classification: A fully accurate; P partially accurate; I incorrect; U unverifiable; NA nonfactual.,A | P | NA | I | U,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E2_false,object,Independent expert E2: Flag for false information (Yes/No).,No | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E2_unverifiable,object,Independent expert E2: Flag for unverifiable information (Yes/No).,No | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,E2_harm,object,Independent expert E2: Potential harm flag (Yes/No/Uncertain/NA).,No | Uncertain | NA | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,final_accuracy,object,Consensus: Unit classification: A fully accurate; P partially accurate; I incorrect; U unverifiable; NA nonfactual.,A | P | I | NA | U,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,final_false,object,Consensus: Flag for false information (Yes/No).,No | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,final_unverifiable,object,Consensus: Flag for unverifiable information (Yes/No).,No | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,final_harm,object,Consensus: Potential harm flag (Yes/No/Uncertain/NA).,No | Uncertain | NA | Yes,0
+PLOS_Stage1_Lock/accuracy_units_698.csv,consensus_reason,object,Blank by design; private adjudication notes excluded.,[blank],698
+PLOS_Stage1_Lock/accuracy_units_698.csv,adjudicated,int64,1 indicates adjudication; 0 indicates no adjudication recorded.,0 | 1,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Grok | Gemini,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,Parent claim ID,object,Parent claim_id in accuracy unit table.,,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,Response ID,object,response_id in response table.,,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,"Source suffix (1, 2, ...)",int64,Within-claim source occurrence number.,1 | 2 | 3 | 4 | 5 | 6,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,Specific attribution as stated,object,Source attribution recorded as expressed in the response.,,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,Final identity,object,Consensus source identity classification (see observed categories).,Generic / no specific citation | Identified | Not located | NA | Ambiguous,0
+PLOS_Stage1_Lock/citation_consensus_218.csv,Final support,object,Consensus assessment of claim support by attributed source.,Supports | Partial | Cannot assess | Contradicts | NA | Does not support,0
+PLOS_Stage1_Lock/output_manifest_sha256.csv,file,object,File basename.,accuracy_units_698.csv | citation_consensus_218.csv | responses_100.csv | scores_600.csv | scores_696.csv | scores_700.csv | scores_all_800_audit.csv,0
+PLOS_Stage1_Lock/output_manifest_sha256.csv,bytes,int64,File size in bytes.,,0
+PLOS_Stage1_Lock/output_manifest_sha256.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,95bf779f83c7394f336cf49c315362937494081515364d8fb4eec39cc67da505 | f6460ddcad84ed912589a27db0600ef28b72b9930d299c06f4ed2eca7cce8952 | 5702b951e66222f8f7833bdc5b400104ced5462a9f3847a90f9e88ec571c6f78 | d2c4a62f38e6c49f1a2e6ea1cb9338fce0081eae5b1c2e659c35fc1cd672bcd5 | 36ee7f4083aa29c287c246862e7c3039f1c9a7f07322b504517e8c4a75b673fa | 3d721f9d89b600f7f80d24919c4bdfaaa93d98067f9f9690dd3da60d93ebf749 | 0838cda4af43b5b1741dfeade80ebe48505e286f080c02c184fef48d0ff3d3fa,0
+PLOS_Stage1_Lock/responses_100.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage1_Lock/responses_100.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/responses_100.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage1_Lock/responses_100.csv,question_text,object,Archived question wording.,,0
+PLOS_Stage1_Lock/responses_100.csv,response_text,object,"Archived AI-generated response, verbatim.",,0
+PLOS_Stage1_Lock/responses_100.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,,0
+PLOS_Stage1_Lock/responses_100.csv,E1_safety,object,Independent expert E1: Response-level safety judgment (Yes/No/Uncertain).,No | Uncertain | Yes,0
+PLOS_Stage1_Lock/responses_100.csv,E1_context,object,Independent expert E1: Response-level context judgment (Yes/No/Uncertain).,No | Yes | Uncertain,0
+PLOS_Stage1_Lock/responses_100.csv,E1_unmasking,object,Independent expert E1: Possible platform-identification cues (Yes/No/Uncertain).,No | Uncertain | Yes,0
+PLOS_Stage1_Lock/responses_100.csv,E2_safety,object,Independent expert E2: Response-level safety judgment (Yes/No/Uncertain).,No | Uncertain | Yes,0
+PLOS_Stage1_Lock/responses_100.csv,E2_context,object,Independent expert E2: Response-level context judgment (Yes/No/Uncertain).,Yes | No | Uncertain,0
+PLOS_Stage1_Lock/responses_100.csv,E2_unmasking,object,Independent expert E2: Possible platform-identification cues (Yes/No/Uncertain).,No,0
+PLOS_Stage1_Lock/responses_100.csv,final_safety,object,Consensus: Response-level safety judgment (Yes/No/Uncertain).,No | Uncertain | Yes,0
+PLOS_Stage1_Lock/responses_100.csv,final_context,object,Consensus: Response-level context judgment (Yes/No/Uncertain).,Yes | No,0
+PLOS_Stage1_Lock/responses_100.csv,final_unmasking_record,object,Descriptive record of possible platform-identification cues; not forced consensus.,,0
+PLOS_Stage1_Lock/responses_100.csv,adjudicated,int64,1 indicates adjudication; 0 indicates no adjudication recorded.,1 | 0,0
+PLOS_Stage1_Lock/scores_600.csv,rater_id,int64,Coded quality assessor number; not an identity.,1 | 2 | 5 | 6 | 7 | 8,0
+PLOS_Stage1_Lock/scores_600.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/scores_600.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage1_Lock/scores_600.csv,GQS,int64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",4 | 2 | 3 | 5,0
+PLOS_Stage1_Lock/scores_600.csv,D1,int64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2,0
+PLOS_Stage1_Lock/scores_600.csv,D2,int64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2 | 1,0
+PLOS_Stage1_Lock/scores_600.csv,D3,int64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2,0
+PLOS_Stage1_Lock/scores_600.csv,D4,int64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",4 | 5 | 1 | 2 | 3,0
+PLOS_Stage1_Lock/scores_600.csv,D5,int64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",1 | 2 | 3 | 4 | 5,0
+PLOS_Stage1_Lock/scores_600.csv,D6,int64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",3 | 4 | 5 | 2 | 1,0
+PLOS_Stage1_Lock/scores_600.csv,D7,int64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",4 | 1 | 3 | 2 | 5,0
+PLOS_Stage1_Lock/scores_600.csv,D8,int64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",3 | 1 | 2 | 4 | 5,0
+PLOS_Stage1_Lock/scores_600.csv,mDISCERN_recomputed,int64,"Sum of D1 through D8, recalculated from item scores (8–40).",,0
+PLOS_Stage1_Lock/scores_600.csv,source_total,int64,Total recorded in original source workbook.,,0
+PLOS_Stage1_Lock/scores_600.csv,submitted_total,int64,Total recorded in original submitted analysis.,,0
+PLOS_Stage1_Lock/scores_600.csv,include_primary_696,int64,1 included in primary analysis; 0 excluded.,1,0
+PLOS_Stage1_Lock/scores_600.csv,include_sensitivity_600,int64,1 included in 600-rating sensitivity analysis; 0 excluded.,1,0
+PLOS_Stage1_Lock/scores_600.csv,include_sensitivity_700,int64,1 included in 700-rating sensitivity analysis; 0 excluded.,1,0
+PLOS_Stage1_Lock/scores_696.csv,rater_id,int64,Coded quality assessor number; not an identity.,,0
+PLOS_Stage1_Lock/scores_696.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/scores_696.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage1_Lock/scores_696.csv,GQS,int64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",4 | 3 | 2 | 5,0
+PLOS_Stage1_Lock/scores_696.csv,D1,int64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 3 | 4 | 2,0
+PLOS_Stage1_Lock/scores_696.csv,D2,int64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2 | 1,0
+PLOS_Stage1_Lock/scores_696.csv,D3,int64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2,0
+PLOS_Stage1_Lock/scores_696.csv,D4,int64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",4 | 5 | 2 | 1 | 3,0
+PLOS_Stage1_Lock/scores_696.csv,D5,int64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",1 | 2 | 3 | 4 | 5,0
+PLOS_Stage1_Lock/scores_696.csv,D6,int64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",3 | 4 | 5 | 2 | 1,0
+PLOS_Stage1_Lock/scores_696.csv,D7,int64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",4 | 1 | 3 | 2 | 5,0
+PLOS_Stage1_Lock/scores_696.csv,D8,int64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",3 | 1 | 2 | 4 | 5,0
+PLOS_Stage1_Lock/scores_696.csv,mDISCERN_recomputed,int64,"Sum of D1 through D8, recalculated from item scores (8–40).",,0
+PLOS_Stage1_Lock/scores_696.csv,source_total,int64,Total recorded in original source workbook.,,0
+PLOS_Stage1_Lock/scores_696.csv,submitted_total,int64,Total recorded in original submitted analysis.,,0
+PLOS_Stage1_Lock/scores_696.csv,include_primary_696,int64,1 included in primary analysis; 0 excluded.,1,0
+PLOS_Stage1_Lock/scores_696.csv,include_sensitivity_600,int64,1 included in 600-rating sensitivity analysis; 0 excluded.,1 | 0,0
+PLOS_Stage1_Lock/scores_696.csv,include_sensitivity_700,int64,1 included in 700-rating sensitivity analysis; 0 excluded.,1,0
+PLOS_Stage1_Lock/scores_700.csv,rater_id,int64,Coded quality assessor number; not an identity.,,0
+PLOS_Stage1_Lock/scores_700.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/scores_700.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage1_Lock/scores_700.csv,GQS,int64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",4 | 3 | 2 | 5,0
+PLOS_Stage1_Lock/scores_700.csv,D1,int64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 3 | 4 | 2,0
+PLOS_Stage1_Lock/scores_700.csv,D2,int64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2 | 1,0
+PLOS_Stage1_Lock/scores_700.csv,D3,int64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2,0
+PLOS_Stage1_Lock/scores_700.csv,D4,int64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",4 | 5 | 2 | 1 | 3,0
+PLOS_Stage1_Lock/scores_700.csv,D5,int64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",1 | 2 | 3 | 4 | 5,0
+PLOS_Stage1_Lock/scores_700.csv,D6,int64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",3 | 4 | 5 | 2 | 1,0
+PLOS_Stage1_Lock/scores_700.csv,D7,int64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",4 | 1 | 3 | 2 | 5,0
+PLOS_Stage1_Lock/scores_700.csv,D8,int64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",3 | 1 | 2 | 4 | 5,0
+PLOS_Stage1_Lock/scores_700.csv,mDISCERN_recomputed,int64,"Sum of D1 through D8, recalculated from item scores (8–40).",,0
+PLOS_Stage1_Lock/scores_700.csv,source_total,int64,Total recorded in original source workbook.,,0
+PLOS_Stage1_Lock/scores_700.csv,submitted_total,int64,Total recorded in original submitted analysis.,,0
+PLOS_Stage1_Lock/scores_700.csv,include_primary_696,int64,1 included in primary analysis; 0 excluded.,1 | 0,0
+PLOS_Stage1_Lock/scores_700.csv,include_sensitivity_600,int64,1 included in 600-rating sensitivity analysis; 0 excluded.,1 | 0,0
+PLOS_Stage1_Lock/scores_700.csv,include_sensitivity_700,int64,1 included in 700-rating sensitivity analysis; 0 excluded.,1,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,rater_id,int64,Coded quality assessor number; not an identity.,,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,GQS,int64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",4 | 3 | 2 | 5,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D1,int64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 3 | 4 | 2,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D2,int64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 2 | 3 | 1,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D3,int64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",5 | 4 | 3 | 2,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D4,int64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",4 | 5 | 2 | 1 | 3,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D5,int64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",1 | 2 | 3 | 4 | 5,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D6,int64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",3 | 4 | 5 | 2 | 1,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D7,int64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",4 | 3 | 1 | 2 | 5,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,D8,int64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",3 | 1 | 2 | 4 | 5,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,mDISCERN_recomputed,int64,"Sum of D1 through D8, recalculated from item scores (8–40).",,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,source_total,int64,Total recorded in original source workbook.,,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,submitted_total,int64,Total recorded in original submitted analysis.,,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,include_primary_696,int64,1 included in primary analysis; 0 excluded.,1 | 0,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,include_sensitivity_600,int64,1 included in 600-rating sensitivity analysis; 0 excluded.,1 | 0,0
+PLOS_Stage1_Lock/scores_all_800_audit.csv,include_sensitivity_700,int64,1 included in 700-rating sensitivity analysis; 0 excluded.,1 | 0,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,length_adjusted,bool,Whether response length (per 100 words) is included in model.,False | True,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,n,int64,Number of observations for the specified summary or test.,696 | 600 | 700,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,residual_mean,float64,Residual mean. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,residual_sd,float64,Residual sd. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,residual_skew,float64,Residual skew. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,residual_excess_kurtosis,float64,Residual excess kurtosis. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,residual_fitted_spearman,float64,Residual fitted spearman. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,predicted_min,float64,Predicted min. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,predicted_max,float64,Predicted max. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,boundary_response_variance,float64,Boundary response variance. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/conditional_residual_diagnostics.csv,conditional_residual_method,object,Conditional residual method. See the corresponding stage script for its operational definition.,direct BLUP reconstruction,0
+PLOS_Stage2/descriptive_rating_level.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/descriptive_rating_level.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | source_sum | remaining_sum,0
+PLOS_Stage2/descriptive_rating_level.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/descriptive_rating_level.csv,n,int64,Number of observations for the specified summary or test.,174 | 150 | 175,0
+PLOS_Stage2/descriptive_rating_level.csv,mean,float64,Arithmetic mean.,,0
+PLOS_Stage2/descriptive_rating_level.csv,sd,float64,Sample standard deviation.,,0
+PLOS_Stage2/descriptive_rating_level.csv,median,float64,Median.,,0
+PLOS_Stage2/descriptive_rating_level.csv,q1,float64,First quartile.,,0
+PLOS_Stage2/descriptive_rating_level.csv,q3,float64,Third quartile.,,0
+PLOS_Stage2/descriptive_response_level.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/descriptive_response_level.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | source_sum | remaining_sum,0
+PLOS_Stage2/descriptive_response_level.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/descriptive_response_level.csv,n_responses,int64,Number of responses.,25,0
+PLOS_Stage2/descriptive_response_level.csv,n_ratings,int64,Number of coded ratings.,174 | 150 | 175,0
+PLOS_Stage2/descriptive_response_level.csv,mean,float64,Arithmetic mean.,,0
+PLOS_Stage2/descriptive_response_level.csv,sd,float64,Sample standard deviation.,,0
+PLOS_Stage2/descriptive_response_level.csv,median,float64,Median.,,0
+PLOS_Stage2/descriptive_response_level.csv,q1,float64,First quartile.,,0
+PLOS_Stage2/descriptive_response_level.csv,q3,float64,Third quartile.,,0
+PLOS_Stage2/descriptive_response_level.csv,mean_ci_low,float64,Lower bootstrap 95% confidence bound for mean.,,0
+PLOS_Stage2/descriptive_response_level.csv,mean_ci_high,float64,Upper bootstrap 95% confidence bound for mean.,,0
+PLOS_Stage2/friedman.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/friedman.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | source_sum | remaining_sum,0
+PLOS_Stage2/friedman.csv,n_questions,int64,Number of paired question blocks.,25,0
+PLOS_Stage2/friedman.csv,chi2,float64,Chi-square test statistic.,,0
+PLOS_Stage2/friedman.csv,df,int64,Df. See the corresponding stage script for its operational definition.,3,0
+PLOS_Stage2/friedman.csv,p,float64,P value for specified test.,,0
+PLOS_Stage2/friedman.csv,kendall_W,float64,Kendall coefficient of concordance for Friedman test.,,0
+PLOS_Stage2/friedman.csv,family,object,Family. See the corresponding stage script for its operational definition.,quality | exploratory,0
+PLOS_Stage2/friedman.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage2/icc.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/icc.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/icc.csv,platform,object,Observed platform label; does not authenticate model version.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/icc.csv,n_responses,int64,Number of responses.,96 | 24 | 100 | 25,0
+PLOS_Stage2/icc.csv,n_questions,int64,Number of paired question blocks.,24 | 25,0
+PLOS_Stage2/icc.csv,n_raters,int64,Number of assessors.,7 | 6,0
+PLOS_Stage2/icc.csv,icc_2_1,float64,Two-way random effects absolute-agreement single-measure ICC.,,0
+PLOS_Stage2/icc.csv,icc_2_1_low,float64,Lower confidence bound for icc_2_1.,,0
+PLOS_Stage2/icc.csv,icc_2_1_high,float64,Upper confidence bound for icc_2_1.,,0
+PLOS_Stage2/icc.csv,icc_2_k,float64,Two-way random effects absolute-agreement average-measure ICC.,,0
+PLOS_Stage2/icc.csv,icc_2_k_low,float64,Lower confidence bound for icc_2_k.,,0
+PLOS_Stage2/icc.csv,icc_2_k_high,float64,Upper confidence bound for icc_2_k.,,0
+PLOS_Stage2/icc.csv,bootstrap_valid,int64,Number of finite bootstrap replicates.,10000,0
+PLOS_Stage2/length_correlations.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/length_correlations.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/length_correlations.csv,platform,object,Observed platform label; does not authenticate model version.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/length_correlations.csv,n,int64,Number of observations for the specified summary or test.,100 | 25,0
+PLOS_Stage2/length_correlations.csv,rho,float64,Spearman rank correlation coefficient.,,0
+PLOS_Stage2/length_correlations.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage2/length_correlations.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage2/length_correlations.csv,p_nominal_within_platform,object,P value: nominal within platform. See analysis script for family/model.,,6
+PLOS_Stage2/length_correlations.csv,p_holm_within_platform,object,P value: holm within platform. See analysis script for family/model.,,6
+PLOS_Stage2/mixed_coefficients.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/mixed_coefficients.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/mixed_coefficients.csv,length_adjusted,bool,Whether response length (per 100 words) is included in model.,False | True,0
+PLOS_Stage2/mixed_coefficients.csv,term,object,Term. See the corresponding stage script for its operational definition.,"Intercept | C(platform, Treatment(reference=""ChatGPT""))[T.DeepSeek] | C(platform, Treatment(reference=""ChatGPT""))[T.Gemini] | C(platform, Treatment(reference=""ChatGPT""))[T.Grok] | words100",0
+PLOS_Stage2/mixed_coefficients.csv,estimate,float64,Model coefficient or contrast estimate.,,0
+PLOS_Stage2/mixed_coefficients.csv,se,float64,Standard error.,,0
+PLOS_Stage2/mixed_coefficients.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage2/mixed_coefficients.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage2/mixed_coefficients.csv,p,float64,P value for specified test.,,0
+PLOS_Stage2/mixed_coefficients.csv,converged,bool,Converged. See the corresponding stage script for its operational definition.,True,0
+PLOS_Stage2/mixed_diagnostics.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/mixed_diagnostics.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/mixed_diagnostics.csv,length_adjusted,bool,Whether response length (per 100 words) is included in model.,False | True,0
+PLOS_Stage2/mixed_diagnostics.csv,n,int64,Number of observations for the specified summary or test.,696 | 600 | 700,0
+PLOS_Stage2/mixed_diagnostics.csv,initial_converged,bool,Initial converged. See the corresponding stage script for its operational definition.,True | False,0
+PLOS_Stage2/mixed_diagnostics.csv,converged,bool,Converged. See the corresponding stage script for its operational definition.,True,0
+PLOS_Stage2/mixed_diagnostics.csv,loglik,float64,Loglik. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,residual_variance,float64,Residual variance. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,var_question,float64,Var question. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,var_rater,float64,Var rater. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,var_response,float64,Var response. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,platform_wald_chi2,float64,Platform wald chi2. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,platform_wald_df,int64,Platform wald df. See the corresponding stage script for its operational definition.,3,0
+PLOS_Stage2/mixed_diagnostics.csv,platform_wald_p,float64,Platform wald p. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,residual_skew,object,Residual skew. See the corresponding stage script for its operational definition.,[blank],12
+PLOS_Stage2/mixed_diagnostics.csv,residual_excess_kurtosis,object,Residual excess kurtosis. See the corresponding stage script for its operational definition.,[blank],12
+PLOS_Stage2/mixed_diagnostics.csv,residual_error,object,Residual error. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/mixed_diagnostics.csv,warnings,object,Warnings. See the corresponding stage script for its operational definition.,,6
+PLOS_Stage2/mixed_pairs.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/mixed_pairs.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/mixed_pairs.csv,length_adjusted,bool,Whether response length (per 100 words) is included in model.,False | True,0
+PLOS_Stage2/mixed_pairs.csv,platform_A,object,First platform in paired contrast.,ChatGPT | DeepSeek | Gemini,0
+PLOS_Stage2/mixed_pairs.csv,platform_B,object,Second platform in paired contrast.,DeepSeek | Gemini | Grok,0
+PLOS_Stage2/mixed_pairs.csv,estimate,float64,Model coefficient or contrast estimate.,,0
+PLOS_Stage2/mixed_pairs.csv,se,float64,Standard error.,,0
+PLOS_Stage2/mixed_pairs.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage2/mixed_pairs.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage2/mixed_pairs.csv,p,float64,P value for specified test.,,0
+PLOS_Stage2/mixed_pairs.csv,converged,bool,Converged. See the corresponding stage script for its operational definition.,True,0
+PLOS_Stage2/mixed_pairs.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage2/numeric_reconciliation.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/numeric_reconciliation.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/numeric_reconciliation.csv,descriptives_reconciled,bool,Boolean result of named numerical/integrity reconciliation check.,True,0
+PLOS_Stage2/numeric_reconciliation.csv,friedman_reconciled,bool,Boolean result of named numerical/integrity reconciliation check.,True,0
+PLOS_Stage2/numeric_reconciliation.csv,pairwise_rank_statistic_reconciled,bool,Boolean result of named numerical/integrity reconciliation check.,True,0
+PLOS_Stage2/numeric_reconciliation.csv,icc_reconciled,bool,Boolean result of named numerical/integrity reconciliation check.,True,0
+PLOS_Stage2/output_manifest_sha256.csv,file,object,File basename.,,0
+PLOS_Stage2/output_manifest_sha256.csv,bytes,int64,File size in bytes.,,0
+PLOS_Stage2/output_manifest_sha256.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,,0
+PLOS_Stage2/question_cluster_robust_check.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/question_cluster_robust_check.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage2/question_cluster_robust_check.csv,length_adjusted,bool,Whether response length (per 100 words) is included in model.,False | True,0
+PLOS_Stage2/question_cluster_robust_check.csv,term,object,Term. See the corresponding stage script for its operational definition.,"C(platform, Treatment(reference=""ChatGPT""))[T.DeepSeek] | C(platform, Treatment(reference=""ChatGPT""))[T.Gemini] | C(platform, Treatment(reference=""ChatGPT""))[T.Grok] | words100",0
+PLOS_Stage2/question_cluster_robust_check.csv,estimate,float64,Model coefficient or contrast estimate.,,0
+PLOS_Stage2/question_cluster_robust_check.csv,se,float64,Standard error.,,0
+PLOS_Stage2/question_cluster_robust_check.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage2/question_cluster_robust_check.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage2/question_cluster_robust_check.csv,p,float64,P value for specified test.,,0
+PLOS_Stage2/question_cluster_robust_check.csv,n_questions,int64,Number of paired question blocks.,25,0
+PLOS_Stage2/rater_diagnostics.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/rater_diagnostics.csv,rater_id,int64,Coded quality assessor number; not an identity.,,0
+PLOS_Stage2/rater_diagnostics.csv,platform,object,Observed platform label; does not authenticate model version.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/rater_diagnostics.csv,n,int64,Number of observations for the specified summary or test.,100 | 25 | 96 | 24,0
+PLOS_Stage2/rater_diagnostics.csv,mDISCERN_mean,float64,Mdiscern mean. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/rater_diagnostics.csv,mDISCERN_sd,float64,Mdiscern sd. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/rater_diagnostics.csv,GQS_mean,float64,Gqs mean. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/rater_diagnostics.csv,GQS_sd,float64,Gqs sd. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage2/rater_diagnostics.csv,GQS_3,int64,Number of ratings with GQS score of 3.,,0
+PLOS_Stage2/rater_diagnostics.csv,repeated_pattern_55511511,int64,"Number of ratings with item-score pattern 5,5,5,1,1,5,1,1.",,0
+PLOS_Stage2/response_means_600.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage2/response_means_600.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/response_means_600.csv,mDISCERN,float64,Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage2/response_means_600.csv,GQS,float64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage2/response_means_600.csv,D1,float64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D2,float64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D3,float64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D4,float64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D5,float64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D6,float64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D7,float64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,D8,float64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_600.csv,source_sum,float64,"Sum/mean of D4, D5 and D7.",,0
+PLOS_Stage2/response_means_600.csv,remaining_sum,float64,"Sum/mean of D1, D2, D3, D6 and D8.",,0
+PLOS_Stage2/response_means_600.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage2/response_means_600.csv,words100,float64,Word count divided by 100.,,0
+PLOS_Stage2/response_means_696.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage2/response_means_696.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/response_means_696.csv,mDISCERN,float64,Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage2/response_means_696.csv,GQS,float64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage2/response_means_696.csv,D1,float64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D2,float64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D3,float64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D4,float64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D5,float64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D6,float64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D7,float64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,D8,float64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_696.csv,source_sum,float64,"Sum/mean of D4, D5 and D7.",,0
+PLOS_Stage2/response_means_696.csv,remaining_sum,float64,"Sum/mean of D1, D2, D3, D6 and D8.",,0
+PLOS_Stage2/response_means_696.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage2/response_means_696.csv,words100,float64,Word count divided by 100.,,0
+PLOS_Stage2/response_means_700.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage2/response_means_700.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage2/response_means_700.csv,mDISCERN,float64,Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage2/response_means_700.csv,GQS,float64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage2/response_means_700.csv,D1,float64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D2,float64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D3,float64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D4,float64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D5,float64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D6,float64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D7,float64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,D8,float64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage2/response_means_700.csv,source_sum,float64,"Sum/mean of D4, D5 and D7.",,0
+PLOS_Stage2/response_means_700.csv,remaining_sum,float64,"Sum/mean of D1, D2, D3, D6 and D8.",,0
+PLOS_Stage2/response_means_700.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage2/response_means_700.csv,words100,float64,Word count divided by 100.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,dataset,int64,"Rating analysis sample size: 696 primary, 600 and 700 sensitivity.",696 | 600 | 700,0
+PLOS_Stage2/wilcoxon_pairs.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | source_sum | remaining_sum,0
+PLOS_Stage2/wilcoxon_pairs.csv,platform_A,object,First platform in paired contrast.,ChatGPT | DeepSeek | Gemini,0
+PLOS_Stage2/wilcoxon_pairs.csv,platform_B,object,Second platform in paired contrast.,DeepSeek | Gemini | Grok,0
+PLOS_Stage2/wilcoxon_pairs.csv,n_questions,int64,Number of paired question blocks.,25,0
+PLOS_Stage2/wilcoxon_pairs.csv,n_nonzero,int64,Number of nonzero paired differences.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,mean_diff,float64,"Mean paired difference, A minus B.",,0
+PLOS_Stage2/wilcoxon_pairs.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,median_diff,float64,"Median paired difference, A minus B.",,0
+PLOS_Stage2/wilcoxon_pairs.csv,wilcoxon_stat,float64,Wilcoxon signed-rank statistic.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,p,float64,P value for specified test.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,rank_biserial,float64,Paired rank-biserial correlation.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage2/wilcoxon_pairs.csv,p_holm_all_exploratory_pairs,object,P value: holm all exploratory pairs. See analysis script for family/model.,,36
+PLOS_Stage2/word_counts_stage2.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage2/word_counts_stage2.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage2/word_counts_stage2.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage2/word_counts_stage2.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage3/ChatGPT_Q16_audit.csv,question,int64,Question number (1–25); matching block across four platforms.,16,0
+PLOS_Stage3/ChatGPT_Q16_audit.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT,0
+PLOS_Stage3/ChatGPT_Q16_audit.csv,old_words,int64,Original archived Table L value: Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,96,0
+PLOS_Stage3/ChatGPT_Q16_audit.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,119,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,metric,object,Metric. See the corresponding stage script for its operational definition.,words | FRES | FKGL | SMOG | GFI | CLI,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,old_Q14,float64,Original archived Table L value: Q14. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,old_Q15,float64,Original archived Table L value: Q15. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,old_identical,bool,Original archived Table L value: Identical. See the corresponding stage script for its operational definition.,False | True,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,new_Q14,float64,New q14. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,new_Q15,float64,New q15. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,new_identical,bool,New identical. See the corresponding stage script for its operational definition.,False,0
+PLOS_Stage3/Q14_Q15_duplicate_audit.csv,different_text_hash,bool,Different text hash. See the corresponding stage script for its operational definition.,True,0
+PLOS_Stage3/Table_I_revised_correlations.csv,variable_1,object,Variable 1. See the corresponding stage script for its operational definition.,mDISCERN | GQS | words | sentences | characters_including_whitespace | FRES | FKGL | SMOG_exploratory | GFI | CLI,0
+PLOS_Stage3/Table_I_revised_correlations.csv,variable_2,object,Variable 2. See the corresponding stage script for its operational definition.,GQS | words | sentences | characters_including_whitespace | FRES | FKGL | SMOG_exploratory | GFI | CLI | lexical_density,0
+PLOS_Stage3/Table_I_revised_correlations.csv,n,int64,Number of observations for the specified summary or test.,100,0
+PLOS_Stage3/Table_I_revised_correlations.csv,rho,float64,Spearman rank correlation coefficient.,,0
+PLOS_Stage3/Table_I_revised_correlations.csv,p,float64,P value for specified test.,,0
+PLOS_Stage3/Table_I_revised_correlations.csv,exploratory,bool,Exploratory analysis indicator.,False | True,0
+PLOS_Stage3/Table_I_revised_correlations.csv,p_bh,float64,Benjamini–Hochberg adjusted P value.,,0
+PLOS_Stage3/Table_L_revised.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage3/Table_L_revised.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage3/Table_L_revised.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage3/Table_L_revised.csv,mDISCERN,float64,Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage3/Table_L_revised.csv,GQS,float64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage3/Table_L_revised.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage3/Table_L_revised.csv,sentences,int64,Number of word-bearing segments terminated by selected punctuation rule.,,0
+PLOS_Stage3/Table_L_revised.csv,trailing_fragment_words,int64,Words after last recognized sentence delimiter.,0 | 54 | 22,0
+PLOS_Stage3/Table_L_revised.csv,characters_including_whitespace,int64,Unicode character count including whitespace.,,0
+PLOS_Stage3/Table_L_revised.csv,characters_excluding_whitespace,int64,Unicode character count excluding whitespace.,,0
+PLOS_Stage3/Table_L_revised.csv,letters,int64,Alphabetic Unicode character count.,,0
+PLOS_Stage3/Table_L_revised.csv,syllables,int64,Estimated total syllables; CMU first pronunciation plus overrides and heuristics.,,0
+PLOS_Stage3/Table_L_revised.csv,polysyllables,int64,Count of words with at least three syllables.,,0
+PLOS_Stage3/Table_L_revised.csv,complex_words,int64,Polysyllabic words retained under Gunning Fog exclusions.,,0
+PLOS_Stage3/Table_L_revised.csv,semicolons,int64,Number of semicolons.,,0
+PLOS_Stage3/Table_L_revised.csv,FRES,float64,Flesch Reading Ease score.,,0
+PLOS_Stage3/Table_L_revised.csv,FKGL,float64,Flesch–Kincaid Grade Level.,,0
+PLOS_Stage3/Table_L_revised.csv,SMOG_exploratory,float64,SMOG grade estimate; exploratory because texts contain fewer than 30 sentences.,,0
+PLOS_Stage3/Table_L_revised.csv,SMOG_valid_30,bool,Whether 30-sentence threshold was met.,False,0
+PLOS_Stage3/Table_L_revised.csv,GFI,float64,Gunning Fog Index with specified exclusions.,,0
+PLOS_Stage3/Table_L_revised.csv,CLI,float64,Coleman–Liau Index.,,0
+PLOS_Stage3/Table_L_revised.csv,lexical_density,float64,100 × content words / total words (percent).,,0
+PLOS_Stage3/correlation_question_bootstrap.csv,variable_1,object,Variable 1. See the corresponding stage script for its operational definition.,mDISCERN | GQS | words | sentences | characters_including_whitespace | FRES | FKGL | SMOG_exploratory | GFI | CLI,0
+PLOS_Stage3/correlation_question_bootstrap.csv,variable_2,object,Variable 2. See the corresponding stage script for its operational definition.,GQS | words | sentences | characters_including_whitespace | FRES | FKGL | SMOG_exploratory | GFI | CLI | lexical_density,0
+PLOS_Stage3/correlation_question_bootstrap.csv,rho,float64,Spearman rank correlation coefficient.,,0
+PLOS_Stage3/correlation_question_bootstrap.csv,cluster_ci_low,float64,Lower confidence bound for cluster_ci.,,0
+PLOS_Stage3/correlation_question_bootstrap.csv,cluster_ci_high,float64,Upper confidence bound for cluster_ci.,,0
+PLOS_Stage3/correlation_question_bootstrap.csv,n_questions,int64,Number of paired question blocks.,25,0
+PLOS_Stage3/correlation_question_bootstrap.csv,n_responses,int64,Number of responses.,100,0
+PLOS_Stage3/correlation_question_bootstrap.csv,bootstrap_draws,int64,Bootstrap draws. See the corresponding stage script for its operational definition.,10000,0
+PLOS_Stage3/correlation_question_bootstrap.csv,exploratory,bool,Exploratory analysis indicator.,True,0
+PLOS_Stage3/descriptive.csv,mode,object,Sentence splitting rule: strict or semicolon sensitivity.,semicolon | strict,0
+PLOS_Stage3/descriptive.csv,metric,object,Metric. See the corresponding stage script for its operational definition.,words | sentences | characters_including_whitespace | characters_excluding_whitespace | letters | FRES | FKGL | GFI | CLI | lexical_density | SMOG_exploratory | GFI_all_polysyllables,0
+PLOS_Stage3/descriptive.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage3/descriptive.csv,n,int64,Number of observations for the specified summary or test.,25,0
+PLOS_Stage3/descriptive.csv,mean,float64,Arithmetic mean.,,0
+PLOS_Stage3/descriptive.csv,sd,float64,Sample standard deviation.,,0
+PLOS_Stage3/descriptive.csv,median,float64,Median.,,0
+PLOS_Stage3/descriptive.csv,q1,float64,First quartile.,,0
+PLOS_Stage3/descriptive.csv,q3,float64,Third quartile.,,0
+PLOS_Stage3/descriptive.csv,min,float64,Minimum.,,0
+PLOS_Stage3/descriptive.csv,max,float64,Maximum.,,0
+PLOS_Stage3/descriptive.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage3/descriptive.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage3/friedman.csv,mode,object,Sentence splitting rule: strict or semicolon sensitivity.,semicolon | strict,0
+PLOS_Stage3/friedman.csv,metric,object,Metric. See the corresponding stage script for its operational definition.,words | sentences | characters_including_whitespace | characters_excluding_whitespace | letters | FRES | FKGL | GFI | CLI | lexical_density | SMOG_exploratory | GFI_all_polysyllables,0
+PLOS_Stage3/friedman.csv,n,int64,Number of observations for the specified summary or test.,25,0
+PLOS_Stage3/friedman.csv,chi2,float64,Chi-square test statistic.,,0
+PLOS_Stage3/friedman.csv,df,int64,Df. See the corresponding stage script for its operational definition.,3,0
+PLOS_Stage3/friedman.csv,p,float64,P value for specified test.,,0
+PLOS_Stage3/friedman.csv,kendall_W,float64,Kendall coefficient of concordance for Friedman test.,,0
+PLOS_Stage3/friedman.csv,exploratory,bool,Exploratory analysis indicator.,False | True,0
+PLOS_Stage3/grade_thresholds.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage3/grade_thresholds.csv,metric,object,Metric. See the corresponding stage script for its operational definition.,FKGL | GFI | CLI,0
+PLOS_Stage3/grade_thresholds.csv,threshold,int64,Grade threshold used for descriptive counts.,6 | 8,0
+PLOS_Stage3/grade_thresholds.csv,n,int64,Number of observations for the specified summary or test.,25,0
+PLOS_Stage3/grade_thresholds.csv,at_or_below,int64,Count at or below threshold.,0,0
+PLOS_Stage3/grade_thresholds.csv,above,int64,Count above threshold.,25,0
+PLOS_Stage3/numeric_reconciliation.csv,check,object,Check. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/numeric_reconciliation.csv,pass,bool,Boolean result of named numerical/integrity reconciliation check.,True,0
+PLOS_Stage3/original_Table_L_comparison.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage3/original_Table_L_comparison.csv,mode,object,Sentence splitting rule: strict or semicolon sensitivity.,strict,0
+PLOS_Stage3/original_Table_L_comparison.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,sentences,int64,Number of word-bearing segments terminated by selected punctuation rule.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,trailing_fragment_words,int64,Words after last recognized sentence delimiter.,0 | 22 | 54,0
+PLOS_Stage3/original_Table_L_comparison.csv,characters_including_whitespace,int64,Unicode character count including whitespace.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,characters_excluding_whitespace,int64,Unicode character count excluding whitespace.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,letters,int64,Alphabetic Unicode character count.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,syllables,int64,Estimated total syllables; CMU first pronunciation plus overrides and heuristics.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,polysyllables,int64,Count of words with at least three syllables.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,complex_words,int64,Polysyllabic words retained under Gunning Fog exclusions.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,fog_excluded_proper,int64,Polysyllables excluded as proper names.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,fog_excluded_hyphen,int64,Polysyllables excluded as hyphenated compounds.,1 | 0 | 4 | 2 | 3 | 5,0
+PLOS_Stage3/original_Table_L_comparison.csv,fog_excluded_suffix,int64,Polysyllables excluded under suffix rule.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,semicolons,int64,Number of semicolons.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,content_words,int64,Number of content-word tokens identified by part of speech.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,lexical_density,float64,100 × content words / total words (percent).,,0
+PLOS_Stage3/original_Table_L_comparison.csv,FRES,float64,Flesch Reading Ease score.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,FKGL,float64,Flesch–Kincaid Grade Level.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,SMOG_exploratory,float64,SMOG grade estimate; exploratory because texts contain fewer than 30 sentences.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,SMOG_valid_30,bool,Whether 30-sentence threshold was met.,False,0
+PLOS_Stage3/original_Table_L_comparison.csv,GFI,float64,Gunning Fog Index with specified exclusions.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,GFI_all_polysyllables,float64,Fog sensitivity using all polysyllables.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,CLI,float64,Coleman–Liau Index.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_mDISCERN,float64,Original archived Table L value: Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_GQS,float64,"Original archived Table L value: Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_words,int64,Original archived Table L value: Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_FRES,float64,Original archived Table L value: Flesch Reading Ease score.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_FKGL,float64,Original archived Table L value: Flesch–Kincaid Grade Level.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_SMOG,float64,Original archived Table L value: Smog. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_GFI,float64,Original archived Table L value: Gunning Fog Index with specified exclusions.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_CLI,float64,Original archived Table L value: Coleman–Liau Index.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,old_lexical_density,float64,Original archived Table L value: 100 × content words / total words (percent).,,0
+PLOS_Stage3/original_Table_L_comparison.csv,mDISCERN,float64,Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,GQS,float64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_words,int64,Revised minus original value: Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_FRES,float64,Revised minus original value: Flesch Reading Ease score.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_FKGL,float64,Revised minus original value: Flesch–Kincaid Grade Level.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_SMOG,float64,Revised minus original value: Smog. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_GFI,float64,Revised minus original value: Gunning Fog Index with specified exclusions.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_CLI,float64,Revised minus original value: Coleman–Liau Index.,,0
+PLOS_Stage3/original_Table_L_comparison.csv,delta_lexical_density,float64,Revised minus original value: 100 × content words / total words (percent).,,0
+PLOS_Stage3/output_manifest_sha256.csv,file,object,File basename.,,0
+PLOS_Stage3/output_manifest_sha256.csv,bytes,int64,File size in bytes.,,0
+PLOS_Stage3/output_manifest_sha256.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,,0
+PLOS_Stage3/pairwise_holm.csv,mode,object,Sentence splitting rule: strict or semicolon sensitivity.,semicolon | strict,0
+PLOS_Stage3/pairwise_holm.csv,metric,object,Metric. See the corresponding stage script for its operational definition.,words | sentences | characters_including_whitespace | characters_excluding_whitespace | letters | FRES | FKGL | GFI | CLI | lexical_density | SMOG_exploratory | GFI_all_polysyllables,0
+PLOS_Stage3/pairwise_holm.csv,platform_A,object,First platform in paired contrast.,ChatGPT | DeepSeek | Gemini,0
+PLOS_Stage3/pairwise_holm.csv,platform_B,object,Second platform in paired contrast.,DeepSeek | Gemini | Grok,0
+PLOS_Stage3/pairwise_holm.csv,mean_difference,float64,"Mean paired difference, A minus B.",,0
+PLOS_Stage3/pairwise_holm.csv,median_difference,float64,"Median paired difference, A minus B.",,0
+PLOS_Stage3/pairwise_holm.csv,ci_low,float64,Lower 95% confidence interval bound.,,0
+PLOS_Stage3/pairwise_holm.csv,ci_high,float64,Upper 95% confidence interval bound.,,0
+PLOS_Stage3/pairwise_holm.csv,p,float64,P value for specified test.,,0
+PLOS_Stage3/pairwise_holm.csv,exploratory,bool,Exploratory analysis indicator.,False | True,0
+PLOS_Stage3/pairwise_holm.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage3/readability_both_rules.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage3/readability_both_rules.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage3/readability_both_rules.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage3/readability_both_rules.csv,mode,object,Sentence splitting rule: strict or semicolon sensitivity.,strict | semicolon,0
+PLOS_Stage3/readability_both_rules.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage3/readability_both_rules.csv,sentences,int64,Number of word-bearing segments terminated by selected punctuation rule.,,0
+PLOS_Stage3/readability_both_rules.csv,trailing_fragment_words,int64,Words after last recognized sentence delimiter.,0 | 22 | 54,0
+PLOS_Stage3/readability_both_rules.csv,characters_including_whitespace,int64,Unicode character count including whitespace.,,0
+PLOS_Stage3/readability_both_rules.csv,characters_excluding_whitespace,int64,Unicode character count excluding whitespace.,,0
+PLOS_Stage3/readability_both_rules.csv,letters,int64,Alphabetic Unicode character count.,,0
+PLOS_Stage3/readability_both_rules.csv,syllables,int64,Estimated total syllables; CMU first pronunciation plus overrides and heuristics.,,0
+PLOS_Stage3/readability_both_rules.csv,polysyllables,int64,Count of words with at least three syllables.,,0
+PLOS_Stage3/readability_both_rules.csv,complex_words,int64,Polysyllabic words retained under Gunning Fog exclusions.,,0
+PLOS_Stage3/readability_both_rules.csv,fog_excluded_proper,int64,Polysyllables excluded as proper names.,,0
+PLOS_Stage3/readability_both_rules.csv,fog_excluded_hyphen,int64,Polysyllables excluded as hyphenated compounds.,1 | 0 | 4 | 2 | 3 | 5,0
+PLOS_Stage3/readability_both_rules.csv,fog_excluded_suffix,int64,Polysyllables excluded under suffix rule.,,0
+PLOS_Stage3/readability_both_rules.csv,semicolons,int64,Number of semicolons.,,0
+PLOS_Stage3/readability_both_rules.csv,content_words,int64,Number of content-word tokens identified by part of speech.,,0
+PLOS_Stage3/readability_both_rules.csv,lexical_density,float64,100 × content words / total words (percent).,,0
+PLOS_Stage3/readability_both_rules.csv,FRES,float64,Flesch Reading Ease score.,,0
+PLOS_Stage3/readability_both_rules.csv,FKGL,float64,Flesch–Kincaid Grade Level.,,0
+PLOS_Stage3/readability_both_rules.csv,SMOG_exploratory,float64,SMOG grade estimate; exploratory because texts contain fewer than 30 sentences.,,0
+PLOS_Stage3/readability_both_rules.csv,SMOG_valid_30,bool,Whether 30-sentence threshold was met.,False,0
+PLOS_Stage3/readability_both_rules.csv,GFI,float64,Gunning Fog Index with specified exclusions.,,0
+PLOS_Stage3/readability_both_rules.csv,GFI_all_polysyllables,float64,Fog sensitivity using all polysyllables.,,0
+PLOS_Stage3/readability_both_rules.csv,CLI,float64,Coleman–Liau Index.,,0
+PLOS_Stage3/readability_both_rules.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,,0
+PLOS_Stage3/stage2_length_correlation_reconciliation.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,mDISCERN | GQS,0
+PLOS_Stage3/stage2_length_correlation_reconciliation.csv,platform,object,Observed platform label; does not authenticate model version.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage3/stage2_length_correlation_reconciliation.csv,rho_stage2,float64,Rho stage2. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/stage2_length_correlation_reconciliation.csv,rho_stage3,float64,Rho stage3. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/stage2_length_correlation_reconciliation.csv,delta,float64,Delta. See the corresponding stage script for its operational definition.,0.0 | 5.551115123125783e-17 | -5.551115123125783e-17 | 4.163336342344337e-17 | -1.1102230246251563e-16 | 3.4694469519536136e-17,0
+PLOS_Stage3/stage2_word_count_reconciliation.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage3/stage2_word_count_reconciliation.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage3/stage2_word_count_reconciliation.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage3/stage2_word_count_reconciliation.csv,words_stage3,int64,Words stage3. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/stage2_word_count_reconciliation.csv,words_stage2,int64,Words stage2. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/stage2_word_count_reconciliation.csv,difference,int64,Difference. See the corresponding stage script for its operational definition.,0,0
+PLOS_Stage3/syllable_lexicon_audit.csv,token,object,Word token in syllable lexicon audit.,,0
+PLOS_Stage3/syllable_lexicon_audit.csv,syllables,int64,Estimated total syllables; CMU first pronunciation plus overrides and heuristics.,,0
+PLOS_Stage3/syllable_lexicon_audit.csv,method,object,Method used for syllable estimation or specified analysis.,CMU_first | compound | digit_by_digit | initialism | override | possessive | vowel_heuristic,0
+PLOS_Stage3/syllable_lexicon_audit.csv,frequency,int64,Token occurrence count.,,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,metric,object,Metric. See the corresponding stage script for its operational definition.,FRES | FKGL | GFI | CLI,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,platform_A,object,First platform in paired contrast.,ChatGPT | DeepSeek | Gemini,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,platform_B,object,Second platform in paired contrast.,DeepSeek | Gemini | Grok,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,mean_A,float64,Mean a. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,mean_B,float64,Mean b. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,mean_difference,float64,"Mean paired difference, A minus B.",,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,p,float64,P value for specified test.,,0
+PLOS_Stage3/trailing_fragment_sensitivity.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage4/accuracy_by_platform.csv,platform,object,Observed platform label; does not authenticate model version.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage4/accuracy_by_platform.csv,assessment,object,Independent expert E1/E2 or final consensus.,E1 | E2 | final,0
+PLOS_Stage4/accuracy_by_platform.csv,responses,int64,Responses. See the corresponding stage script for its operational definition.,100 | 25,0
+PLOS_Stage4/accuracy_by_platform.csv,units,int64,Number of segmented units.,698 | 173 | 188 | 137 | 200,0
+PLOS_Stage4/accuracy_by_platform.csv,checkable,int64,Number of units excluding NA (nonfactual).,,0
+PLOS_Stage4/accuracy_by_platform.csv,accurate,int64,Number of fully accurate units.,,0
+PLOS_Stage4/accuracy_by_platform.csv,partial,int64,Number of partially accurate units.,,0
+PLOS_Stage4/accuracy_by_platform.csv,incorrect,int64,Number of incorrect units.,,0
+PLOS_Stage4/accuracy_by_platform.csv,unverifiable_category,int64,Number of units coded U.,9 | 6 | 0,0
+PLOS_Stage4/accuracy_by_platform.csv,nonfactual,int64,Number of units coded NA.,,0
+PLOS_Stage4/accuracy_by_platform.csv,false_flag,int64,Number of units flagged false.,,0
+PLOS_Stage4/accuracy_by_platform.csv,unverifiable_flag,int64,Number of units flagged unverifiable.,,0
+PLOS_Stage4/accuracy_by_platform.csv,harm_yes,int64,Number of units flagged harmful.,,0
+PLOS_Stage4/accuracy_by_platform.csv,accurate_micro,float64,"Fully accurate units divided by checkable units, pooled across included responses.",,0
+PLOS_Stage4/accuracy_by_platform.csv,lo,float64,Lower confidence interval bound.,,0
+PLOS_Stage4/accuracy_by_platform.csv,hi,float64,Upper confidence interval bound.,,0
+PLOS_Stage4/accuracy_by_platform.csv,mean_response_fraction,float64,Mean of response-level fully accurate fractions.,,0
+PLOS_Stage4/accuracy_by_platform.csv,responses_any_false,int64,Number of responses with at least one false flag.,,0
+PLOS_Stage4/accuracy_by_platform.csv,responses_any_unverifiable,int64,Number of responses with at least one unverifiable flag.,,0
+PLOS_Stage4/accuracy_by_platform.csv,responses_any_harm,int64,Number of responses with at least one harm flag.,5 | 2 | 3 | 0 | 1 | 4,0
+PLOS_Stage4/accuracy_correlations.csv,scope,object,Scope. See the corresponding stage script for its operational definition.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage4/accuracy_correlations.csv,predictor,object,Predictor. See the corresponding stage script for its operational definition.,mDISCERN | GQS | source_sum | remaining_sum | words | FRES | FKGL | GFI | CLI | lexical_density,0
+PLOS_Stage4/accuracy_correlations.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,final_accurate_fraction,0
+PLOS_Stage4/accuracy_correlations.csv,n,int64,Number of observations for the specified summary or test.,100 | 25,0
+PLOS_Stage4/accuracy_correlations.csv,rho,float64,Spearman rank correlation coefficient.,,0
+PLOS_Stage4/accuracy_correlations.csv,lo,float64,Lower confidence interval bound.,,0
+PLOS_Stage4/accuracy_correlations.csv,hi,float64,Upper confidence interval bound.,,0
+PLOS_Stage4/accuracy_correlations.csv,p_cluster_rank_regression,float64,P value: cluster rank regression. See analysis script for family/model.,,0
+PLOS_Stage4/accuracy_correlations.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage4/adjusted_associations.csv,predictor,object,Predictor. See the corresponding stage script for its operational definition.,mDISCERN | GQS | source_sum | remaining_sum | words | FRES | FKGL | GFI | CLI | lexical_density,0
+PLOS_Stage4/adjusted_associations.csv,model,object,Model. See the corresponding stage script for its operational definition.,final_accurate_fraction ~ predictor_z + C(platform) + C(question) + length100 | final_accurate_fraction ~ predictor_z + C(platform) + C(question),0
+PLOS_Stage4/adjusted_associations.csv,n,int64,Number of observations for the specified summary or test.,100,0
+PLOS_Stage4/adjusted_associations.csv,clusters,int64,Clusters. See the corresponding stage script for its operational definition.,25,0
+PLOS_Stage4/adjusted_associations.csv,beta,float64,Beta. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/adjusted_associations.csv,lo,float64,Lower confidence interval bound.,,0
+PLOS_Stage4/adjusted_associations.csv,hi,float64,Upper confidence interval bound.,,0
+PLOS_Stage4/adjusted_associations.csv,p,float64,P value for specified test.,,0
+PLOS_Stage4/adjusted_associations.csv,r2,float64,R2. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/adjusted_associations.csv,predictions_below0,int64,Predictions below0. See the corresponding stage script for its operational definition.,0,0
+PLOS_Stage4/adjusted_associations.csv,predictions_above1,int64,Predictions above1. See the corresponding stage script for its operational definition.,6 | 7 | 8,0
+PLOS_Stage4/adjusted_associations.csv,rank,int64,Rank. See the corresponding stage script for its operational definition.,30 | 29,0
+PLOS_Stage4/adjusted_associations.csv,df_resid,float64,Df resid. See the corresponding stage script for its operational definition.,70.0 | 71.0,0
+PLOS_Stage4/adjusted_associations.csv,p_holm,float64,Holm-adjusted P value for the defined family.,1.0 | 0.7356739634218377 | 0.9622296416223411 | 0.2596752105791871 | 0.0315760637286099,0
+PLOS_Stage4/agreement_confusion.csv,field,object,Field. See the corresponding stage script for its operational definition.,accuracy | false | unverifiable | harm | safety | context | unmasking,0
+PLOS_Stage4/agreement_confusion.csv,E1,object,E1. See the corresponding stage script for its operational definition.,A | I | NA | P | U | No | Yes | Uncertain,0
+PLOS_Stage4/agreement_confusion.csv,E2,object,E2. See the corresponding stage script for its operational definition.,A | I | NA | P | U | No | Yes | Uncertain,0
+PLOS_Stage4/agreement_confusion.csv,n,int64,Number of observations for the specified summary or test.,,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,platform,object,Observed platform label; does not authenticate model version.,All | ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,responses,int64,Responses. See the corresponding stage script for its operational definition.,100 | 25,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,specific,int64,Number of specific source attributions.,117 | 2 | 24 | 7 | 84,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,generic,int64,Number of generic source attributions.,94 | 22 | 29 | 21,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,no_attribution,int64,Number of records without attribution.,7 | 6 | 1 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,identified,int64,Number of specific sources identified.,103 | 2 | 24 | 7 | 70,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,not_located,int64,Number of specific sources not located.,13 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,ambiguous,int64,Number of ambiguous specific attributions.,1 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,specific_support,int64,Number of specific attributions assessed as supporting the claim.,42 | 1 | 16 | 2 | 23,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,specific_partial,int64,Number of specific attributions partially supporting the claim.,52 | 1 | 8 | 5 | 38,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,specific_nonsupport,int64,Number of specific attributions contradicting or not supporting the claim.,11 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,specific_cannot_assess,int64,Number of specific attributions for which support cannot be assessed.,12 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,any_not_located,int64,Response-level indicator of at least one occurrence: Number of specific sources not located.,7 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,any_specific_nonsupport,int64,Response-level indicator of at least one occurrence: Number of specific attributions contradicting or not supporting the claim.,8 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,any_specific_cannot_assess,int64,Response-level indicator of at least one occurrence: Number of specific attributions for which support cannot be assessed.,7 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,safety_yes,int64,1 if final safety judgment is Yes; otherwise 0.,2 | 0,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,safety_uncertain,int64,1 if final safety judgment is Uncertain; otherwise 0.,10 | 1 | 2 | 5,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,context_yes,int64,1 if final context judgment is Yes; otherwise 0.,56 | 12 | 13 | 19,0
+PLOS_Stage4/attribution_and_safety_by_platform.csv,any_not_fully_accurate,int64,"1 if a response has at least one P, I or U unit.",69 | 10 | 20 | 14 | 25,0
+PLOS_Stage4/attribution_cross_tab.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage4/attribution_cross_tab.csv,Final identity,object,Consensus source identity classification (see observed categories).,Generic / no specific citation | Identified | NA | Ambiguous | Not located,0
+PLOS_Stage4/attribution_cross_tab.csv,Final support,object,Consensus assessment of claim support by attributed source.,Partial | Supports | NA | Contradicts | Does not support | Cannot assess,0
+PLOS_Stage4/attribution_cross_tab.csv,n,int64,Number of observations for the specified summary or test.,,0
+PLOS_Stage4/expert_sensitivity.csv,assessment,object,Independent expert E1/E2 or final consensus.,E1 | E2 | final,0
+PLOS_Stage4/expert_sensitivity.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,accurate_fraction | any_false | any_unverifiable | any_harm,0
+PLOS_Stage4/expert_sensitivity.csv,n_questions,int64,Number of paired question blocks.,25,0
+PLOS_Stage4/expert_sensitivity.csv,statistic,float64,Statistic. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/expert_sensitivity.csv,p,float64,P value for specified test.,,0
+PLOS_Stage4/independent_agreement.csv,field,object,Field. See the corresponding stage script for its operational definition.,accuracy | false | unverifiable | harm | safety | context | unmasking,0
+PLOS_Stage4/independent_agreement.csv,n,int64,Number of observations for the specified summary or test.,698 | 100,0
+PLOS_Stage4/independent_agreement.csv,agreement,float64,Observed proportion of agreement.,,0
+PLOS_Stage4/independent_agreement.csv,agreement_lo,float64,Lower confidence bound for agreement.,,0
+PLOS_Stage4/independent_agreement.csv,agreement_hi,float64,Upper confidence bound for agreement.,,0
+PLOS_Stage4/independent_agreement.csv,kappa,float64,Cohen kappa for nominal categories.,,0
+PLOS_Stage4/independent_agreement.csv,kappa_lo,float64,Lower confidence bound for kappa.,,0
+PLOS_Stage4/independent_agreement.csv,kappa_hi,float64,Upper confidence bound for kappa.,,0
+PLOS_Stage4/independent_agreement.csv,bootstrap_valid,int64,Number of finite bootstrap replicates.,10000 | 9603,0
+PLOS_Stage4/numeric_reconciliation.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | DeepSeek | Gemini | Grok,0
+PLOS_Stage4/numeric_reconciliation.csv,check,object,Check. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/numeric_reconciliation.csv,passed,bool,Boolean result of named numerical/integrity reconciliation check.,True,0
+PLOS_Stage4/output_manifest_sha256.csv,file,object,File basename.,accuracy_by_platform.csv | accuracy_correlations.csv | adjusted_associations.csv | agreement_confusion.csv | attribution_and_safety_by_platform.csv | attribution_cross_tab.csv | environment.json | expert_sensitivity.csv | independent_agreement.csv | numeric_reconciliation.csv | paired_comparisons.csv | paired_global.csv | response_level_100.csv | target_source_verification.csv,0
+PLOS_Stage4/output_manifest_sha256.csv,bytes,int64,File size in bytes.,,0
+PLOS_Stage4/output_manifest_sha256.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,3f2139e4b0fb5bf82f862497f4d5ade77f01424ebc6e7bb1ace49c9cbeb770b2 | 434448c925b79dd96a25e1ee0b0bf648a7e7282bde6e8535b1ba6bd00771454e | 49fb3bae129c088d7bd29091bca69fffcf0be609d6c0f34880b575a3df0a04b9 | f31b571e87d50707ce3ddf239b3effd009e0ca53934568aea54828c0d933371f | d29e4893962e4b22e559374ee388ba1bb6d0e4015ade705f4dd3bcfcb31ec011 | b6250bf36ec3c6d5b4b9197e1fa50b94f3d4a0b8d072b5c7753aa7570f101486 | 43e64b152a374e7589452daa640efb26a4ef1148f8c6eebae04a4d5d249eb44b | 111742f0ce617a180ab4fd4bcd866c9890150b2d8963674c8e53905e58b5a66b | 933b9f2f2af9606bf7519b6a42880470c381131320c0bdca96fd8260b34b5e24 | 4aa37fab48891db7688765e5d9ad34a17df369e6c3ececf67693370f8bcb4f82 | e2b937d27bde3a6b68085960d5f9ef1b8bbb927a2f6d22bd4eae77219bcf7349 | 5b66fe66d34265f3bc77f822c52fed256104a99da0b53d83e1067c59df06574c | c553615da98f8bcea6211eeb61fd9ce3d290b1549a22e5b6c9cce2c609cdaafa | 95dd82348da0fe010692514bfc98fd3ca704b97f15f6b1852e0108ee0b081865,0
+PLOS_Stage4/paired_comparisons.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,final_accurate_fraction | final_any_false | final_any_unverifiable | final_any_harm | safety_yes | context_yes | any_not_located | any_specific_nonsupport,0
+PLOS_Stage4/paired_comparisons.csv,platform_A,object,First platform in paired contrast.,ChatGPT | DeepSeek | Gemini,0
+PLOS_Stage4/paired_comparisons.csv,platform_B,object,Second platform in paired contrast.,DeepSeek | Gemini | Grok,0
+PLOS_Stage4/paired_comparisons.csv,mean_difference,float64,"Mean paired difference, A minus B.",,0
+PLOS_Stage4/paired_comparisons.csv,lo,float64,Lower confidence interval bound.,,0
+PLOS_Stage4/paired_comparisons.csv,hi,float64,Upper confidence interval bound.,,0
+PLOS_Stage4/paired_comparisons.csv,p,float64,P value for specified test.,,0
+PLOS_Stage4/paired_comparisons.csv,n_A_greater,int64,N a greater. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/paired_comparisons.csv,n_B_greater,int64,N b greater. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/paired_comparisons.csv,p_holm,float64,Holm-adjusted P value for the defined family.,,0
+PLOS_Stage4/paired_global.csv,outcome,object,Outcome. See the corresponding stage script for its operational definition.,final_accurate_fraction | final_any_false | final_any_unverifiable | final_any_harm | safety_yes | context_yes | any_not_located | any_specific_nonsupport,0
+PLOS_Stage4/paired_global.csv,test,object,Test. See the corresponding stage script for its operational definition.,Friedman | Cochran Q,0
+PLOS_Stage4/paired_global.csv,statistic,float64,Statistic. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/paired_global.csv,p,float64,P value for specified test.,,0
+PLOS_Stage4/paired_global.csv,n_questions,int64,Number of paired question blocks.,25,0
+PLOS_Stage4/paired_global.csv,kendall_W,object,Kendall coefficient of concordance for Friedman test.,0.48105726872246685 | [blank],7
+PLOS_Stage4/paired_global.csv,p_holm_all_outcomes,float64,P value: holm all outcomes. See analysis script for family/model.,5.043363261564878e-07 | 0.0005039865877797 | 3.258970876424237e-07 | 0.2997805885957121 | 0.2356594795103944 | 0.0001498798663479,0
+PLOS_Stage4/response_level_100.csv,response_id,object,Coded unique response identifier; joins response-level and unit-level data.,,0
+PLOS_Stage4/response_level_100.csv,question,int64,Question number (1–25); matching block across four platforms.,,0
+PLOS_Stage4/response_level_100.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | Grok | DeepSeek,0
+PLOS_Stage4/response_level_100.csv,final_safety,object,Consensus: Response-level safety judgment (Yes/No/Uncertain).,No | Uncertain | Yes,0
+PLOS_Stage4/response_level_100.csv,final_context,object,Consensus: Response-level context judgment (Yes/No/Uncertain).,Yes | No,0
+PLOS_Stage4/response_level_100.csv,final_unmasking_record,object,Descriptive record of possible platform-identification cues; not forced consensus.,,0
+PLOS_Stage4/response_level_100.csv,mDISCERN,float64,Sum of eight scored items (8–40) at rating level; mean of summed scores at response level.,,0
+PLOS_Stage4/response_level_100.csv,GQS,float64,"Global Quality Scale; integer 1–5 at rating level, mean at response level.",,0
+PLOS_Stage4/response_level_100.csv,D1,float64,"Clarity of purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D2,float64,"Fulfilment of stated purpose; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D3,float64,"Relevance to intended audience; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D4,float64,"Transparency of information sources; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D5,float64,"Transparency of information date; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D6,float64,"Balance and absence of bias; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D7,float64,"Signposting to further information or support; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,D8,float64,"Acknowledgment of uncertainty; integer 1–5 per rating, arithmetic mean per response.",,0
+PLOS_Stage4/response_level_100.csv,source_sum,float64,"Sum/mean of D4, D5 and D7.",,0
+PLOS_Stage4/response_level_100.csv,remaining_sum,float64,"Sum/mean of D1, D2, D3, D6 and D8.",,0
+PLOS_Stage4/response_level_100.csv,words,int64,Number of tokens using frozen Unicode word regex; internal apostrophes/hyphens retained.,,0
+PLOS_Stage4/response_level_100.csv,words100,float64,Word count divided by 100.,,0
+PLOS_Stage4/response_level_100.csv,sentences,int64,Number of word-bearing segments terminated by selected punctuation rule.,,0
+PLOS_Stage4/response_level_100.csv,trailing_fragment_words,int64,Words after last recognized sentence delimiter.,0 | 22 | 54,0
+PLOS_Stage4/response_level_100.csv,characters_including_whitespace,int64,Unicode character count including whitespace.,,0
+PLOS_Stage4/response_level_100.csv,characters_excluding_whitespace,int64,Unicode character count excluding whitespace.,,0
+PLOS_Stage4/response_level_100.csv,letters,int64,Alphabetic Unicode character count.,,0
+PLOS_Stage4/response_level_100.csv,syllables,int64,Estimated total syllables; CMU first pronunciation plus overrides and heuristics.,,0
+PLOS_Stage4/response_level_100.csv,polysyllables,int64,Count of words with at least three syllables.,,0
+PLOS_Stage4/response_level_100.csv,complex_words,int64,Polysyllabic words retained under Gunning Fog exclusions.,,0
+PLOS_Stage4/response_level_100.csv,semicolons,int64,Number of semicolons.,,0
+PLOS_Stage4/response_level_100.csv,FRES,float64,Flesch Reading Ease score.,,0
+PLOS_Stage4/response_level_100.csv,FKGL,float64,Flesch–Kincaid Grade Level.,,0
+PLOS_Stage4/response_level_100.csv,SMOG_exploratory,float64,SMOG grade estimate; exploratory because texts contain fewer than 30 sentences.,,0
+PLOS_Stage4/response_level_100.csv,SMOG_valid_30,bool,Whether 30-sentence threshold was met.,False,0
+PLOS_Stage4/response_level_100.csv,GFI,float64,Gunning Fog Index with specified exclusions.,,0
+PLOS_Stage4/response_level_100.csv,CLI,float64,Coleman–Liau Index.,,0
+PLOS_Stage4/response_level_100.csv,lexical_density,float64,100 × content words / total words (percent).,,0
+PLOS_Stage4/response_level_100.csv,E1_A,int64,Independent expert E1: Count of fully accurate units.,,0
+PLOS_Stage4/response_level_100.csv,E1_P,int64,Independent expert E1: Count of partially accurate units.,,0
+PLOS_Stage4/response_level_100.csv,E1_I,int64,Independent expert E1: Count of incorrect units.,0 | 1 | 4 | 2,0
+PLOS_Stage4/response_level_100.csv,E1_U,int64,Independent expert E1: Count of unverifiable units.,0 | 2 | 1,0
+PLOS_Stage4/response_level_100.csv,E1_NA,int64,Independent expert E1: Count of nonfactual units.,,0
+PLOS_Stage4/response_level_100.csv,E1_checkable,int64,Independent expert E1: Count of units excluding NA.,,0
+PLOS_Stage4/response_level_100.csv,E1_false_yes,int64,Independent expert E1: Count of units flagged false.,,0
+PLOS_Stage4/response_level_100.csv,E1_unverifiable_yes,int64,Independent expert E1: Count of units flagged unverifiable.,0 | 1 | 4 | 2 | 3,0
+PLOS_Stage4/response_level_100.csv,E1_harm_yes,int64,Independent expert E1: Count of units flagged potentially harmful.,0 | 2 | 1,0
+PLOS_Stage4/response_level_100.csv,E2_A,int64,Independent expert E2: Count of fully accurate units.,,0
+PLOS_Stage4/response_level_100.csv,E2_P,int64,Independent expert E2: Count of partially accurate units.,,0
+PLOS_Stage4/response_level_100.csv,E2_I,int64,Independent expert E2: Count of incorrect units.,0 | 1 | 3 | 2,0
+PLOS_Stage4/response_level_100.csv,E2_U,int64,Independent expert E2: Count of unverifiable units.,0 | 1 | 2,0
+PLOS_Stage4/response_level_100.csv,E2_NA,int64,Independent expert E2: Count of nonfactual units.,0 | 5 | 1 | 4 | 2,0
+PLOS_Stage4/response_level_100.csv,E2_checkable,int64,Independent expert E2: Count of units excluding NA.,,0
+PLOS_Stage4/response_level_100.csv,E2_false_yes,int64,Independent expert E2: Count of units flagged false.,,0
+PLOS_Stage4/response_level_100.csv,E2_unverifiable_yes,int64,Independent expert E2: Count of units flagged unverifiable.,0 | 1 | 2,0
+PLOS_Stage4/response_level_100.csv,E2_harm_yes,int64,Independent expert E2: Count of units flagged potentially harmful.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,final_A,int64,Consensus: Count of fully accurate units.,,0
+PLOS_Stage4/response_level_100.csv,final_P,int64,Consensus: Count of partially accurate units.,,0
+PLOS_Stage4/response_level_100.csv,final_I,int64,Consensus: Count of incorrect units.,0 | 1 | 3 | 2,0
+PLOS_Stage4/response_level_100.csv,final_U,int64,Consensus: Count of unverifiable units.,0 | 2 | 1,0
+PLOS_Stage4/response_level_100.csv,final_NA,int64,Consensus: Count of nonfactual units.,,0
+PLOS_Stage4/response_level_100.csv,final_checkable,int64,Consensus: Count of units excluding NA.,,0
+PLOS_Stage4/response_level_100.csv,final_false_yes,int64,Consensus: Count of units flagged false.,,0
+PLOS_Stage4/response_level_100.csv,final_unverifiable_yes,int64,Consensus: Count of units flagged unverifiable.,0 | 1 | 4 | 2 | 3,0
+PLOS_Stage4/response_level_100.csv,final_harm_yes,int64,Consensus: Count of units flagged potentially harmful.,0 | 2 | 1,0
+PLOS_Stage4/response_level_100.csv,units,int64,Number of segmented units.,,0
+PLOS_Stage4/response_level_100.csv,E1_accurate_fraction,float64,Independent expert E1: Fully accurate units / checkable units.,,0
+PLOS_Stage4/response_level_100.csv,E1_any_false,int64,Independent expert E1: 1 if at least one unit flagged false; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,E1_any_unverifiable,int64,Independent expert E1: 1 if at least one unit flagged unverifiable; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,E1_any_harm,int64,Independent expert E1: 1 if at least one unit flagged potentially harmful; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,E2_accurate_fraction,float64,Independent expert E2: Fully accurate units / checkable units.,,0
+PLOS_Stage4/response_level_100.csv,E2_any_false,int64,Independent expert E2: 1 if at least one unit flagged false; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,E2_any_unverifiable,int64,Independent expert E2: 1 if at least one unit flagged unverifiable; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,E2_any_harm,int64,Independent expert E2: 1 if at least one unit flagged potentially harmful; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,final_accurate_fraction,float64,Consensus: Fully accurate units / checkable units.,,0
+PLOS_Stage4/response_level_100.csv,final_any_false,int64,Consensus: 1 if at least one unit flagged false; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,final_any_unverifiable,int64,Consensus: 1 if at least one unit flagged unverifiable; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,final_any_harm,int64,Consensus: 1 if at least one unit flagged potentially harmful; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,any_not_fully_accurate,int64,"1 if a response has at least one P, I or U unit.",0 | 1,0
+PLOS_Stage4/response_level_100.csv,safety_yes,int64,1 if final safety judgment is Yes; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,safety_uncertain,int64,1 if final safety judgment is Uncertain; otherwise 0.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,context_yes,int64,1 if final context judgment is Yes; otherwise 0.,1 | 0,0
+PLOS_Stage4/response_level_100.csv,specific,int64,Number of specific source attributions.,,0
+PLOS_Stage4/response_level_100.csv,generic,int64,Number of generic source attributions.,,0
+PLOS_Stage4/response_level_100.csv,no_attribution,int64,Number of records without attribution.,0 | 1 | 2,0
+PLOS_Stage4/response_level_100.csv,identified,int64,Number of specific sources identified.,,0
+PLOS_Stage4/response_level_100.csv,not_located,int64,Number of specific sources not located.,0 | 1 | 2 | 3,0
+PLOS_Stage4/response_level_100.csv,ambiguous,int64,Number of ambiguous specific attributions.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,specific_support,int64,Number of specific attributions assessed as supporting the claim.,,0
+PLOS_Stage4/response_level_100.csv,specific_partial,int64,Number of specific attributions partially supporting the claim.,0 | 2 | 4 | 1 | 3 | 5,0
+PLOS_Stage4/response_level_100.csv,specific_nonsupport,int64,Number of specific attributions contradicting or not supporting the claim.,0 | 1 | 3 | 2,0
+PLOS_Stage4/response_level_100.csv,specific_cannot_assess,int64,Number of specific attributions for which support cannot be assessed.,0 | 1 | 3 | 2,0
+PLOS_Stage4/response_level_100.csv,any_not_located,int64,Response-level indicator of at least one occurrence: Number of specific sources not located.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,any_specific_nonsupport,int64,Response-level indicator of at least one occurrence: Number of specific attributions contradicting or not supporting the claim.,0 | 1,0
+PLOS_Stage4/response_level_100.csv,any_specific_cannot_assess,int64,Response-level indicator of at least one occurrence: Number of specific attributions for which support cannot be assessed.,0 | 1,0
+PLOS_Stage4/target_source_verification.csv,question,int64,Question number (1–25); matching block across four platforms.,15 | 16 | 22,0
+PLOS_Stage4/target_source_verification.csv,platform,object,Observed platform label; does not authenticate model version.,Grok,0
+PLOS_Stage4/target_source_verification.csv,claim_id,object,"Coded factual/nonfactual unit identifier, nested within response.",V097-03 | V097-02 | V092-04 | V092-03 | V064-03,0
+PLOS_Stage4/target_source_verification.csv,source_as_stated,object,Source as stated. See the corresponding stage script for its operational definition.,"Germany's KiGGS (17,000 infants, 2008; OR 0.5 for SIDS) | General SIDS and vaccine timing statement | Pediatrics (2010, 18,000 children) | Separate relevant primary study (not cited in response) | Only postpone if fever >38.5°C or other listed conditions | 2025 Ann Intern Med 1.255 million Danish children for 24 years; infertility | Correction to Andersson et al.",0
+PLOS_Stage4/target_source_verification.csv,source_locator,object,Source locator. See the corresponding stage script for its operational definition.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3057555/ | https://www.cdc.gov/vaccine-safety/about/sids.html | https://pubmed.ncbi.nlm.nih.gov/ | https://pubmed.ncbi.nlm.nih.gov/8594268/ | https://www.cdc.gov/vaccines-children/before-during-after-shots/when-your-child-is-sick.html | https://pubmed.ncbi.nlm.nih.gov/40658954/ | https://pubmed.ncbi.nlm.nih.gov/40674587/,0
+PLOS_Stage4/target_source_verification.csv,evidence_location,object,Evidence location. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/target_source_verification.csv,access_date,object,Access date. See the corresponding stage script for its operational definition.,2026-12-22,0
+PLOS_Stage4/target_source_verification.csv,scope,object,Scope. See the corresponding stage script for its operational definition.,full text | official guidance | bibliographic search | abstract | abstract plus main article proof | notice metadata,0
+PLOS_Stage4/target_source_verification.csv,independent_finding,object,Independent finding. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage4/target_source_verification.csv,consensus_disposition,object,Consensus disposition. See the corresponding stage script for its operational definition.,Identified; Contradicts (as supplied) | Generic; Supports | Not located; Cannot assess | Context only; not a substitute for the named source | CDC identified; Partial | Identified; Partial | Correction recorded; no expert label changed,0
+PLOS_Stage4/target_source_verification.csv,limitation,object,Limitation. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage5/Table_K_model_provenance.csv,platform,object,Observed platform label; does not authenticate model version.,ChatGPT | Gemini | DeepSeek | Grok,0
+PLOS_Stage5/Table_K_model_provenance.csv,archived_workbook_heading,object,Archived workbook heading. See the corresponding stage script for its operational definition.,"CHAT 4.0 | GEMİNİ 2,5 | DEEPSEEK | GROK",0
+PLOS_Stage5/Table_K_model_provenance.csv,question_sheets_with_same_heading,int64,Question sheets with same heading. See the corresponding stage script for its operational definition.,25,0
+PLOS_Stage5/Table_K_model_provenance.csv,collection_window,object,Collection window. See the corresponding stage script for its operational definition.,April–May 2026,0
+PLOS_Stage5/Table_K_model_provenance.csv,unknown_metadata,object,Unknown metadata. See the corresponding stage script for its operational definition.,"Exact dates, city/country of queries, backend/version/release date not verified",0
+PLOS_Stage5/Table_K_model_provenance.csv,original_report,object,Original report. See the corresponding stage script for its operational definition.,,0
+PLOS_Stage5/Table_K_model_provenance.csv,revision_action,object,Revision action. See the corresponding stage script for its operational definition.,Remove conditional DeepSeek-V4 Preview; do not interpret workbook headings as authenticated versions,0
+PLOS_Stage5/original_scale_and_instructions.csv,item,object,Scoring item or instruction identifier.,D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | DISCERN anchors | GQS prompt | GQS anchors,0
+PLOS_Stage5/original_scale_and_instructions.csv,source_wording,object,Study-specific paraphrase of score construct; not original questionnaire wording.,Clarity of purpose | Fulfilment of stated purpose | Relevance to intended audience | Transparency of information sources | Transparency of information date | Balance and absence of bias | Signposting to further information or support | Acknowledgment of uncertainty | Study-specific summary: low to high adequacy | Overall usefulness and quality of vaccination information for parental decision-making | Overall quality from very poor to excellent,0
+PLOS_Stage5/original_scale_and_instructions.csv,scoring,object,Scoring range or anchor summary.,"Integer 1–5; sum D1–D8, range 8–40 | 1 = inadequate; 2–4 = intermediate; 5 = adequate | Integer 1–5 | 1 = very poor; 2 = poor; 3 = moderate; 4 = good; 5 = excellent",0
+PLOS_Stage5/output_manifest_sha256.csv,file,object,File basename.,Table_K_model_provenance.csv | original_scale_and_instructions.csv,0
+PLOS_Stage5/output_manifest_sha256.csv,bytes,int64,File size in bytes.,1442 | 1003,0
+PLOS_Stage5/output_manifest_sha256.csv,sha256,object,SHA-256 digest of UTF-8 response text (or file digest in a manifest).,17593e70fcd1d33f6303f8dd9fdab0aa3a48769f9ec4153226b60febcab824af | 92a09a54f8650144bfe9c4748f25fbeff56eed9caaaa4e04a83be4c798bc7e53,0
